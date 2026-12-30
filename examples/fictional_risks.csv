@@ -1,0 +1,5 @@
+risk_id,asset,description,owner_role,inherent_likelihood,inherent_impact,residual_likelihood,residual_impact,treatment,status,review_date,evidence_reference,fictional
+R-001,Example service accounts,Unauthorized access through compromised credentials,Identity owner,4,5,3,5,reduce,in_progress,2027-01-30,DEMO-01,true
+R-002,Example training records,Accidental disclosure of restricted records,Data owner,3,4,2,3,reduce,review_pending,2027-02-15,DEMO-02,true
+R-003,Example backup service,Service recovery delayed after data loss,Operations owner,5,5,4,5,reduce,open,2027-01-15,DEMO-03,true
+R-004,Example development environment,Minor interruption to test work,Engineering owner,2,3,1,3,accept,review_pending,2027-03-01,DEMO-04,true
